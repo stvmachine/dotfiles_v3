@@ -45,6 +45,7 @@ brew "bun"
 ## AI & ML Tools
 cask "claude-code"
 brew "opencode"
+cask "chatgpt"
 brew "ollama"
 brew "herdr"
 brew "rtk"
