@@ -3,7 +3,7 @@
 # Link the Yazi config files. `ya pkg` writes package.toml through the link,
 # so plugin changes land in this repo.
 mkdir -p ~/.config/yazi
-for file in yazi.toml keymap.toml package.toml
+for file in yazi.toml keymap.toml package.toml init.lua
 	set target ~/.config/yazi/$file
 	if test -e $target; and not test -L $target
 		mv $target $target.backup

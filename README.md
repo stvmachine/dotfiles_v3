@@ -155,10 +155,12 @@ Brewfile.
 
 ### Yazi
 
-`yazi/yazi.toml`, `yazi/keymap.toml` and `yazi/package.toml` are symlinked into
-`~/.config/yazi/` by bootstrap, which then runs `ya pkg install` to fetch the
-plugins pinned in `package.toml` (`toggle-pane`, `zoom`, `piper`,
-`faster-piper`). The plugins themselves aren't committed. Image zoom uses
+`yazi/yazi.toml`, `yazi/keymap.toml`, `yazi/package.toml` and `yazi/init.lua`
+are symlinked into `~/.config/yazi/` by bootstrap, which then runs
+`ya pkg install` to fetch the plugins pinned in `package.toml` (`toggle-pane`,
+`zoom`, `piper`, `faster-piper`, `bunny`). The plugins themselves aren't
+committed. `'` opens [bunny](https://github.com/stelcodes/bunny.yazi)'s
+bookmark menu; its hops are set in `init.lua`. Image zoom uses
 ImageMagick from the Brewfile, and Yazi's built-in PDF preview renders pages
 with `pdftoppm` from poppler.
 

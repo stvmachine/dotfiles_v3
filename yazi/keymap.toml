@@ -4,6 +4,11 @@ run  = "plugin toggle-pane max-preview"
 desc = "Maximize or restore the preview pane"
 
 [[mgr.prepend_keymap]]
+on   = "'"
+run  = "plugin bunny"
+desc = "Hop to a bookmarked directory"
+
+[[mgr.prepend_keymap]]
 on   = "+"
 run  = "plugin zoom 1"
 desc = "Zoom in hovered file"
