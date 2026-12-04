@@ -71,6 +71,10 @@ cask "qlmarkdown"
 # Offline API docs browser (dash/ builds the docsets it doesn't offer)
 cask "dash"
 
+## 3D printing
+cask "bambu-studio"
+cask "ultimaker-cura"
+
 ## Browsers
 cask "brave-browser"
 cask "google-chrome"
